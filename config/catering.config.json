@@ -1,0 +1,263 @@
+{
+  "_instructions": "This file is the ONLY place the chatbot gets facts. If a value here is PENDING_APPROVAL or null, the bot will NOT answer that question - it says it will get you a direct answer and points the customer at the form or phone. That is intended. Replace PENDING_APPROVAL with the real value, or use null if the topic genuinely does not apply. Do not delete keys. Full instructions in config/README.md. Set approval.status to \"approved\" only after a manager has read every line.",
+
+  "approval": {
+    "status": "pending",
+    "reviewed_by": null,
+    "reviewed_on": null,
+    "notes": null
+  },
+
+  "restaurant": {
+    "name": "AHA South Indian Cuisine",
+    "phone": "PENDING_APPROVAL",
+    "email": "PENDING_APPROVAL",
+    "website": "PENDING_APPROVAL",
+    "address": {
+      "line1": "PENDING_APPROVAL",
+      "line2": null,
+      "city": "PENDING_APPROVAL",
+      "state": "PENDING_APPROVAL",
+      "postal_code": "PENDING_APPROVAL"
+    },
+    "hours": [
+      { "days": "PENDING_APPROVAL", "hours": "PENDING_APPROVAL" }
+    ]
+  },
+
+  "catering": {
+    "lead_time": {
+      "minimum_notice": "PENDING_APPROVAL",
+      "minimum_notice_hours": "PENDING_APPROVAL",
+      "rush_orders": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "minimums": {
+      "minimum_order_value": "PENDING_APPROVAL",
+      "minimum_headcount": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "delivery": {
+      "offered": "PENDING_APPROVAL",
+      "radius_miles": "PENDING_APPROVAL",
+      "radius_notes": "PENDING_APPROVAL",
+      "fee_structure": "PENDING_APPROVAL",
+      "base_fee": "PENDING_APPROVAL",
+      "free_delivery_over": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "pickup": {
+      "offered": "PENDING_APPROVAL",
+      "location": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "setup": {
+      "offered": "PENDING_APPROVAL",
+      "description": "PENDING_APPROVAL",
+      "fee": "PENDING_APPROVAL",
+      "chafing_dishes": "PENDING_APPROVAL",
+      "serving_utensils": "PENDING_APPROVAL",
+      "staffing": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "serviceware": {
+      "included": "PENDING_APPROVAL",
+      "description": "PENDING_APPROVAL",
+      "fee": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "large_orders": {
+      "max_headcount": "PENDING_APPROVAL",
+      "notes": "PENDING_APPROVAL"
+    },
+    "deposit": {
+      "required": "PENDING_APPROVAL",
+      "amount": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "cancellation": {
+      "policy": "PENDING_APPROVAL",
+      "notes": null
+    },
+    "payment": {
+      "methods": "PENDING_APPROVAL",
+      "notes": null
+    }
+  },
+
+  "packages": [
+    {
+      "id": "tier-1",
+      "name": "PENDING_APPROVAL",
+      "description": "PENDING_APPROVAL",
+      "price_per_person": "PENDING_APPROVAL",
+      "minimum_headcount": "PENDING_APPROVAL",
+      "includes": [],
+      "available": "PENDING_APPROVAL",
+      "notes": null
+    },
+    {
+      "id": "tier-2",
+      "name": "PENDING_APPROVAL",
+      "description": "PENDING_APPROVAL",
+      "price_per_person": "PENDING_APPROVAL",
+      "minimum_headcount": "PENDING_APPROVAL",
+      "includes": [],
+      "available": "PENDING_APPROVAL",
+      "notes": null
+    },
+    {
+      "id": "tier-3",
+      "name": "PENDING_APPROVAL",
+      "description": "PENDING_APPROVAL",
+      "price_per_person": "PENDING_APPROVAL",
+      "minimum_headcount": "PENDING_APPROVAL",
+      "includes": [],
+      "available": "PENDING_APPROVAL",
+      "notes": null
+    }
+  ],
+
+  "menu_items": [
+    {
+      "id": "idli",
+      "name": "Idli",
+      "description": "Steamed rice and lentil cakes, served with sambar and chutney.",
+      "category": "Breakfast / Tiffin",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "medu-vada",
+      "name": "Medu Vada",
+      "description": "Savoury fried lentil doughnuts, crisp outside and soft inside.",
+      "category": "Breakfast / Tiffin",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "masala-dosa",
+      "name": "Masala Dosa",
+      "description": "Crisp fermented rice crepe filled with spiced potato.",
+      "category": "Dosa",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "uttapam",
+      "name": "Uttapam",
+      "description": "Thick savoury pancake topped with onion, tomato and chilli.",
+      "category": "Dosa",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "sambar",
+      "name": "Sambar",
+      "description": "Lentil and tamarind stew with vegetables.",
+      "category": "Curry",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "vegetable-kurma",
+      "name": "Vegetable Kurma",
+      "description": "Mixed vegetables in a coconut and cashew gravy.",
+      "category": "Curry",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "chettinad-chicken",
+      "name": "Chettinad Chicken",
+      "description": "Chicken in a roasted-spice Chettinad masala.",
+      "category": "Curry",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "hyderabadi-veg-biryani",
+      "name": "Hyderabadi Vegetable Biryani",
+      "description": "Layered basmati rice with vegetables and whole spices.",
+      "category": "Rice",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "lemon-rice",
+      "name": "Lemon Rice",
+      "description": "Rice tempered with mustard seed, turmeric, peanut and lemon.",
+      "category": "Rice",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun",
+      "description": "Milk-solid dumplings soaked in rose-cardamom syrup.",
+      "category": "Dessert",
+      "vegan": null,
+      "vegetarian": null,
+      "contains_dairy": null,
+      "contains_nuts": null,
+      "spice_level": null,
+      "available_for_catering": null,
+      "notes": null
+    }
+  ],
+
+  "seasonal": [],
+
+  "faq_extras": [],
+
+  "escalation": {
+    "response_time": "PENDING_APPROVAL",
+    "phone_hours_note": "PENDING_APPROVAL",
+    "allergy_message": "PENDING_APPROVAL"
+  }
+}

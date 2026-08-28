@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catering — AHA South Indian Cuisine (local demo)</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font: 17px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+        color: #2a1c14;
+        background: #fbf7f2;
+      }
+      header {
+        background: #8a2814;
+        color: #fdf6ee;
+        padding: 56px 24px 64px;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; }
+      header h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 12px; line-height: 1.1; }
+      header p { margin: 0; font-size: 1.15rem; color: #f3d9cb; max-width: 46ch; }
+      main { padding: 48px 24px 140px; }
+      h2 { font-size: 1.4rem; margin: 40px 0 10px; }
+      p { margin: 0 0 14px; }
+      .note {
+        border-left: 3px solid #e0a526;
+        padding: 12px 18px;
+        background: #fff;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+        font-size: 15px;
+        color: #7c6555;
+      }
+      code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <h1>Catering</h1>
+        <p>
+          South Indian food for offices, weddings and community events — cooked the way it
+          is at home, in the quantities you actually need.
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <p class="note">
+        Local demo page. The catering assistant is the button in the bottom-right corner.
+        Add <code>?src=instagram</code> to the URL to see source attribution flow through
+        to the lead and the dashboard at <code>/admin/stats</code>.
+      </p>
+
+      <h2>How it works</h2>
+      <p>
+        Tell us the date, roughly how many people, and whether you want it delivered or
+        collected. We'll come back with a quote and confirm availability.
+      </p>
+
+      <h2>What we cater</h2>
+      <p>
+        Tiffin spreads, full buffets and celebration menus — dosa and idli through to
+        biryani, curries and sweets.
+      </p>
+
+      <h2>Getting it to you</h2>
+      <p>
+        Delivery, setup with chafing dishes, and serving equipment are all available.
+        Ask the assistant for the current terms.
+      </p>
+    </main>
+
+    <script type="module" src="/src/dev.tsx"></script>
+  </body>
+</html>

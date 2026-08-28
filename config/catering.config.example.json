@@ -1,0 +1,317 @@
+{
+  "_instructions": "FICTIONAL SAMPLE DATA - for local development, demos and the automated tests only. None of these prices, policies or dietary flags are real. Never point CATERING_CONFIG_PATH at this file in production. The real file is config/catering.config.json.",
+
+  "approval": {
+    "status": "approved",
+    "reviewed_by": "Sample Manager (fictional)",
+    "reviewed_on": "2026-01-15",
+    "notes": "Sample data. Not real business terms."
+  },
+
+  "restaurant": {
+    "name": "AHA South Indian Cuisine",
+    "phone": "(555) 010-4477",
+    "email": "catering@example-aha.test",
+    "website": "https://example-aha.test/catering",
+    "address": {
+      "line1": "1420 Example Parkway",
+      "line2": "Suite 6",
+      "city": "Sampleton",
+      "state": "TX",
+      "postal_code": "75001"
+    },
+    "hours": [
+      { "days": "Monday - Thursday", "hours": "11:00 AM - 9:00 PM" },
+      { "days": "Friday - Saturday", "hours": "11:00 AM - 10:00 PM" },
+      { "days": "Sunday", "hours": "11:00 AM - 8:00 PM" }
+    ]
+  },
+
+  "catering": {
+    "lead_time": {
+      "minimum_notice": "72 hours",
+      "minimum_notice_hours": 72,
+      "rush_orders": "Orders inside 72 hours are sometimes possible - the team confirms case by case.",
+      "notes": "Orders over 100 guests need 7 days."
+    },
+    "minimums": {
+      "minimum_order_value": 250,
+      "minimum_headcount": 15,
+      "notes": "The minimum is on the food subtotal, before delivery and tax."
+    },
+    "delivery": {
+      "offered": true,
+      "radius_miles": 20,
+      "radius_notes": "Measured from the Sampleton location. Beyond 20 miles the team quotes case by case.",
+      "fee_structure": "$25 flat within 10 miles, $45 from 10 to 20 miles.",
+      "base_fee": 25,
+      "free_delivery_over": 750,
+      "notes": null
+    },
+    "pickup": {
+      "offered": true,
+      "location": "1420 Example Parkway, Suite 6, Sampleton",
+      "notes": "Pickup orders are packed hot and ready at your chosen time."
+    },
+    "setup": {
+      "offered": true,
+      "description": "Drop-off setup: we arrange the buffet line, set out chafing dishes and label every dish.",
+      "fee": 75,
+      "chafing_dishes": "Included with the setup service - wire racks, water pans and fuel.",
+      "serving_utensils": "Serving spoons and tongs are included with every order.",
+      "staffing": "On-site attendants are available for events over 75 guests, quoted separately.",
+      "notes": null
+    },
+    "serviceware": {
+      "included": true,
+      "description": "Disposable plates, cutlery, napkins and cups for the full guest count.",
+      "fee": 0,
+      "notes": "Compostable serviceware is available on request."
+    },
+    "large_orders": {
+      "max_headcount": 400,
+      "notes": "Above 400 guests the team builds a custom plan - call to discuss."
+    },
+    "deposit": {
+      "required": true,
+      "amount": "25% of the estimated total",
+      "notes": "The team takes the deposit by phone or in person. The chatbot never collects payment details."
+    },
+    "cancellation": {
+      "policy": "Cancel 72 hours or more before the event for a full refund of the deposit. Inside 72 hours the deposit is non-refundable.",
+      "notes": null
+    },
+    "payment": {
+      "methods": "Card, cash, or company check. Invoicing is available for corporate accounts.",
+      "notes": "All payment is handled by staff directly - never through this chat."
+    }
+  },
+
+  "packages": [
+    {
+      "id": "tier-1",
+      "name": "Tiffin Spread",
+      "description": "Breakfast and light-lunch style South Indian spread.",
+      "price_per_person": 16,
+      "minimum_headcount": 15,
+      "includes": [
+        "Choice of two tiffin items",
+        "Sambar and two chutneys",
+        "One rice dish",
+        "Disposable serviceware"
+      ],
+      "available": true,
+      "notes": null
+    },
+    {
+      "id": "tier-2",
+      "name": "Classic Buffet",
+      "description": "The standard event buffet - the most popular choice for corporate lunches.",
+      "price_per_person": 24,
+      "minimum_headcount": 20,
+      "includes": [
+        "Two appetisers",
+        "Two curries (vegetarian or non-vegetarian)",
+        "Biryani or rice",
+        "Bread basket",
+        "One dessert",
+        "Disposable serviceware"
+      ],
+      "available": true,
+      "notes": null
+    },
+    {
+      "id": "tier-3",
+      "name": "Celebration Feast",
+      "description": "Full-service spread for weddings and large community events.",
+      "price_per_person": 36,
+      "minimum_headcount": 40,
+      "includes": [
+        "Three appetisers",
+        "Four curries",
+        "Two rice dishes",
+        "Bread basket",
+        "Two desserts",
+        "Chafing dishes and buffet setup"
+      ],
+      "available": true,
+      "notes": "Setup service is included in this tier."
+    }
+  ],
+
+  "menu_items": [
+    {
+      "id": "idli",
+      "name": "Idli",
+      "description": "Steamed rice and lentil cakes, served with sambar and chutney.",
+      "category": "Breakfast / Tiffin",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "mild",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "medu-vada",
+      "name": "Medu Vada",
+      "description": "Savoury fried lentil doughnuts, crisp outside and soft inside.",
+      "category": "Breakfast / Tiffin",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "mild",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "masala-dosa",
+      "name": "Masala Dosa",
+      "description": "Crisp fermented rice crepe filled with spiced potato.",
+      "category": "Dosa",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "medium",
+      "available_for_catering": true,
+      "notes": "Best served fresh - the team will advise on timing for large orders."
+    },
+    {
+      "id": "uttapam",
+      "name": "Uttapam",
+      "description": "Thick savoury pancake topped with onion, tomato and chilli.",
+      "category": "Dosa",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "medium",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "sambar",
+      "name": "Sambar",
+      "description": "Lentil and tamarind stew with vegetables.",
+      "category": "Curry",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "medium",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "vegetable-kurma",
+      "name": "Vegetable Kurma",
+      "description": "Mixed vegetables in a coconut and cashew gravy.",
+      "category": "Curry",
+      "vegan": false,
+      "vegetarian": true,
+      "contains_dairy": true,
+      "contains_nuts": true,
+      "spice_level": "mild",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "chettinad-chicken",
+      "name": "Chettinad Chicken",
+      "description": "Chicken in a roasted-spice Chettinad masala.",
+      "category": "Curry",
+      "vegan": false,
+      "vegetarian": false,
+      "contains_dairy": false,
+      "contains_nuts": false,
+      "spice_level": "hot",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "hyderabadi-veg-biryani",
+      "name": "Hyderabadi Vegetable Biryani",
+      "description": "Layered basmati rice with vegetables and whole spices.",
+      "category": "Rice",
+      "vegan": false,
+      "vegetarian": true,
+      "contains_dairy": true,
+      "contains_nuts": true,
+      "spice_level": "medium",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "lemon-rice",
+      "name": "Lemon Rice",
+      "description": "Rice tempered with mustard seed, turmeric, peanut and lemon.",
+      "category": "Rice",
+      "vegan": true,
+      "vegetarian": true,
+      "contains_dairy": false,
+      "contains_nuts": true,
+      "spice_level": "mild",
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "gulab-jamun",
+      "name": "Gulab Jamun",
+      "description": "Milk-solid dumplings soaked in rose-cardamom syrup.",
+      "category": "Dessert",
+      "vegan": false,
+      "vegetarian": true,
+      "contains_dairy": true,
+      "contains_nuts": false,
+      "spice_level": null,
+      "available_for_catering": true,
+      "notes": null
+    },
+    {
+      "id": "paneer-tikka",
+      "name": "Paneer Tikka",
+      "description": "Marinated paneer cubes grilled with peppers and onion.",
+      "category": "Appetiser",
+      "vegan": false,
+      "vegetarian": true,
+      "contains_dairy": true,
+      "contains_nuts": false,
+      "spice_level": "medium",
+      "available_for_catering": false,
+      "notes": "Not currently offered for catering."
+    }
+  ],
+
+  "seasonal": [
+    {
+      "id": "onam-sadhya",
+      "title": "Onam Sadhya Platter",
+      "details": "Traditional banana-leaf Sadhya platter, available for Onam bookings.",
+      "starts_on": "2026-08-01",
+      "ends_on": "2026-09-15"
+    },
+    {
+      "id": "pongal-menu",
+      "title": "Pongal Festival Menu",
+      "details": "Ven pongal and sakkarai pongal for Pongal celebrations.",
+      "starts_on": "2026-01-10",
+      "ends_on": "2026-01-20"
+    }
+  ],
+
+  "faq_extras": [
+    {
+      "question": "Do you cater on public holidays?",
+      "answer": "Holiday catering is available but books up early - the team confirms each date individually."
+    }
+  ],
+
+  "escalation": {
+    "response_time": "within 1 business day",
+    "phone_hours_note": "The catering line is answered during restaurant hours.",
+    "allergy_message": "For anything allergy-related I have to hand you to a person - our team can walk you through exactly how each dish is prepared and how our kitchen handles cross-contact."
+  }
+}
